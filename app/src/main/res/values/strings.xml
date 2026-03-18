@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">lemonade</string>
+    <string name="lemon_select" />
+    <string name="lemon_tree_content_description" />
+    <string name="lemon_squeeze" />
+    <string name="lemon_content_description" />
+    <string name="lemon_drink">\n</string>
+    <string name="lemonade_content_description" />
+    <string name="lemon_empty_glass" />
+    <string name="empty_glass_content_description" />
+    <string name="Keep_tapping_the_lemon_to_squeeze_it" />
+    <string name="Tap_the_lemon_tree_to_select_a_lemon" />
+    <string name="Tap_the_lemonade_to_drink_it" />
+    <string name="lemon_restart" />
+    <string name="Tap_the_empty_glass_to_start_again" />
+</resources>
